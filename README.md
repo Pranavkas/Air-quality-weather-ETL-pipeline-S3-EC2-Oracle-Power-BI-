@@ -93,6 +93,22 @@ python -m pytest
 
 ---
 
+## Sample Output & Results
+
+- **`fact_city_day`:** `21,800` city-day rows across 5 cities (`2015–present`) — see [samples/fact_city_day_sample.csv](samples/fact_city_day_sample.csv) (50 rows from 2023 with all 3 sources populated).
+- **`anomaly_flag`:** `1,885` flagged `robust_z` anomalies — see [samples/anomaly_flag_sample.csv](samples/anomaly_flag_sample.csv).
+- **CPCB AQI vs. Open-Meteo `pm2_5_mean` correlation** ([samples/source_check.csv](samples/source_check.csv)):
+
+| City | Overlap Days | Pearson Correlation (`cpcb_pm25_corr`) |
+|---|---:|---:|
+| Bengaluru | 515 | 0.6957 |
+| Chennai | 513 | 0.6702 |
+| Delhi | 515 | 0.7337 |
+| Lucknow | 515 | 0.7619 |
+| Mumbai | 514 | 0.8431 |
+
+---
+
 ## Attribution
 - Air Quality & Weather data: [Open-Meteo](https://open-meteo.com/) (CAMS & ERA5)
 - Historical Indian AQI bulletins: CPCB via Zenodo (`10.5281/zenodo.11146316`)
