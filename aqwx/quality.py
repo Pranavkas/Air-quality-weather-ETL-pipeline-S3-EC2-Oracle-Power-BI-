@@ -1,8 +1,6 @@
-"""Quality checks and anomaly flags."""
 import numpy as np
 import pandas as pd
 
-# Plausible bounds; a value outside is rejected, not loaded.
 RANGES = {
     "pm2_5_mean": (0, 1000), "pm10_mean": (0, 2000),
     "temp_max_c": (-10, 55), "temp_min_c": (-10, 55),
