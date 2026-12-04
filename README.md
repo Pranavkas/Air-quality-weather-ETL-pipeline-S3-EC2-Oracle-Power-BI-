@@ -1,4 +1,4 @@
-# Air Quality & Weather ETL Pipeline (S3 · Oracle · Power BI)
+# Air Quality & Weather ETL Pipeline (S3 · EC2 · Oracle · Power BI)
 
 An end-to-end data engineering pipeline that extracts daily air quality and weather data for 5 Indian cities (**Delhi, Mumbai, Bengaluru, Chennai, Lucknow**), archives raw API responses in **AWS S3**, transforms and validates metrics at the **city-day grain**, loads them idempotently into **Oracle 21c XE** (`MERGE` upserts + watermarks + anomaly detection), and exports marts for **Power BI** reporting.
 
