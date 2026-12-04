@@ -1,4 +1,4 @@
-"""Export Oracle marts to CSVs in powerbi/data/ for offline Power BI reporting."""
+
 import pathlib
 import sys
 
@@ -9,7 +9,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from aqwx import config, load  # noqa: F401  (config auto-loads .env)
+from aqwx import config, load  
 
 OUT_DIR = ROOT / "powerbi" / "data"
 
