@@ -1,4 +1,4 @@
-"""Settings for the air quality and weather pipeline. Secrets come from environment variables."""
+
 import os
 import pathlib
 
