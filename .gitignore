@@ -1,5 +1,7 @@
 .env
 data/
+powerbi/data/
 venv/
 logs/
 __pycache__/
+.pytest_cache/
